@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>КП - Рельефно-шлифовальный станок АНКОРД РШМ 8 Премиум</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #eef2f7;
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 36px 24px;
+        }
+
+        .slides-container {
+            max-width: 1280px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .slide {
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.18);
+            padding: 36px 42px;
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .slide-title {
+            font-size: 32px;
+            font-weight: 800;
+            color: #0a2b4e;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 6px solid #e63946;
+            padding-left: 20px;
+        }
+
+        .badge-red {
+            background: #e63946;
+            color: white;
+            padding: 4px 16px;
+            border-radius: 40px;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .grid-2col, .grid-3col {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin: 24px 0;
+        }
+
+        .grid-2col > div, .grid-3col > div {
+            flex: 1;
+            background: #f8fafc;
+            border-radius: 28px;
+            padding: 22px 20px;
+            transition: 0.1s;
+        }
+
+        .photo-placeholder {
+            background: #e9ecef;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #6c757d;
+            text-align: center;
+            padding: 24px 12px;
+            margin-bottom: 16px;
+            border: 1px dashed #adb5bd;
+            font-weight: 500;
+        }
+
+        .feature-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #0f2b3d;
+        }
+
+        .price-tag {
+            background: #ffebee;
+            border-left: 6px solid #e63946;
+            padding: 16px 24px;
+            border-radius: 24px;
+            margin: 20px 0;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .total-price {
+            background: linear-gradient(135deg, #0a2b4e, #b71c1c);
+            color: white;
+            font-size: 34px;
+            font-weight: 800;
+            text-align: center;
+            padding: 24px;
+            border-radius: 48px;
+            margin-top: 20px;
+        }
+
+        .tech-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin: 20px 0;
+        }
+
+        .tech-table td, .tech-table th {
+            border: 1px solid #e2e8f0;
+            padding: 14px 18px;
+            vertical-align: top;
+        }
+
+        .tech-table th {
+            background: #f1f5f9;
+            font-weight: 700;
+            width: 38%;
+            color: #1e2a44;
+        }
+
+        .qa-block {
+            background: #f9f9ff;
+            padding: 20px;
+            border-radius: 28px;
+            margin-top: 20px;
+        }
+
+        .contact-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            background: #0a2b4e;
+            color: white;
+            padding: 20px 28px;
+            border-radius: 48px;
+            margin-top: 28px;
+        }
+
+        hr {
+            margin: 24px 0;
+            border: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #e63946, #e2e8f0);
+        }
+
+        .video-link {
+            color: #e63946;
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .slide {
+                box-shadow: none;
+                border: 1px solid #ccc;
+                border-radius: 0;
+                page-break-after: always;
+            }
+            .total-price, .contact-row {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="slides-container">
+
+    <!-- СЛАЙД 1 - ТИТУЛ -->
+    <div class="slide">
+        <div style="text-align: center; margin-top: 12px;">
+            <div class="badge-red" style="display: inline-block;">ТОП ПРОДАЖ</div>
+            <div style="font-size: 13px; letter-spacing: 2px; margin-top: 16px; color: #e63946; font-weight: 600;">ПРОИЗВОДИТЕЛЬНОСТЬ ДО 120 М²/ДЕНЬ</div>
+            <div style="font-size: 46px; font-weight: 800; color: #0a2b4e; margin: 20px 0 8px;">Рельефно-шлифовальный станок</div>
+            <div style="font-size: 44px; font-weight: 800; background: linear-gradient(135deg, #0a2b4e, #e63946); -webkit-background-clip: text; background-clip: text; color: transparent;">«РШМ-8 ПРЕМИУМ»</div>
+            <img src="images/glavnaya.png" alt="РШМ 8 Премиум" style="width:100%; border-radius:20px; margin-bottom:16px;">
+            <div style="font-size: 18px; color: #334155; margin: 24px 0 12px;">Идеально для шлифования МДФ, массива, шпона, 2D/3D фрезеровки<br>Вакуумный стол, 8-ми осевая карусель, PLC управление</div>
+            <hr style="width: 80px; margin: 24px auto;">
+            <div style="display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; margin-top: 20px;">
+                <span>✅ Вакуумная фиксация заготовок</span>
+                <span>✅ Точность настройки до 0,1 мм</span>
+                <span>✅ 100 программ в PLC</span>
+            </div>
+            <div style="margin-top: 40px;">
+                <span class="badge-red">📅 Срок изготовления: 35 рабочих дней</span>&nbsp;&nbsp;
+                <span class="badge-red" style="background:#2c3e66;">🛡 Гарантия 12 месяцев</span>
+            </div>
+            <div style="margin-top: 36px;">
+                <span class="video-link">▶ Видео работы: https://www.youtube.com/watch?v=P6SbnJU5xxc</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- СЛАЙД 2 - ПРЕИМУЩЕСТВА -->
+    <div class="slide">
+        <div class="slide-title">Почему выбирают <span style="color:#e63946;">«РШМ-8 Премиум»</span></div>
+        <div class="grid-3col">
+            <div>
+                <img src="images/karusel.jpg" alt="РШМ 8 Премиум" style="width:100%; border-radius:20px; margin-bottom:16px;">
+                <div class="feature-title">Идеальная равномерность</div>
+                <div>8-осевая карусель исключает провалы и полосы, даёт чистоту шлифования как вручную.</div>
+            </div>
+            <div>
+                <img src="images/plc.jpg" alt="РШМ 8 Премиум" style="width:100%; border-radius:20px; margin-bottom:16px;">
+                <div class="feature-title">PLC – интеллектуальный контроль</div>
+                <div>До 100 программ, точная регулировка скоростей, высоты (0,1 мм), режим «погонаж».</div>
+            </div>
+            <div>
+                <img src="images/mechanism.jpg" alt="РШМ 8 Премиум" style="width:100%; border-radius:20px; margin-bottom:16px;">
+                <div class="feature-title">Быстрая смена абразива</div>
+                <div>Подпружиненный механизм чашечных узлов, смена барабанов без инструмента.</div>
+            </div>
+        </div>
+        <div class="grid-2col">
+            <div>
+                <img src="images/chashki.jpg" alt="РШМ 8 Премиум" style="width:100%; border-radius:20px; margin-bottom:16px;">
+                <div class="feature-title">Чашечные узлы (2 шт)</div>
+                <div>Шлифовка вертикальных стенок фрезеровки, обработка изолятора и белого грунта.</div>
+            </div>
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: вакуумная станция / аспирация</div>
+                <div class="feature-title">Аспирация + вакуум</div>
+                <div>Выходы Ø160 мм + встроенная вакуумная станция 320 м³/ч – чистота и фиксация.</div>
+            </div>
+        </div>
+        <div class="price-tag">🚀 Ресурс расходных материалов до 1,5 месяцев при интенсивной работе (благодаря системе обдува и качественному абразиву).</div>
+    </div>
+
+    <!-- СЛАЙД 3 - НАЗНАЧЕНИЕ -->
+    <div class="slide">
+        <div class="slide-title">Назначение и технологические возможности</div>
+        <div style="display: flex; gap: 24px; flex-wrap: wrap;">
+            <div style="flex: 1.2;">
+                <div style="font-size: 17px; line-height: 1.45; margin-bottom: 20px;">
+                    Станок <strong>РШМ 8 Премиум</strong> создан для высокоточной шлифовки фрезерованных фасадов, дверей, элементов корпусной мебели.
+                    Обрабатывает МДФ, массив, шпонированные плиты. 3 типа обработки: первичная, по изолятору, по мягкому белому грунту.
+                </div>
+                <div class="grid-2col" style="margin-top: 0;">
+                    <div>
+                        <strong>📏 Размеры деталей:</strong><br>
+                        Ширина до 1200 мм<br>
+                        Высота до 100 мм<br>
+                        Длина до 3000 мм
+                    </div>
+                    <div>
+                        <strong>⚙️ Регулировки:</strong><br>
+                        • Скорость стола (до 5,3 м/мин)<br>
+                        • Скорость карусели / барабанов / чашек<br>
+                        • Высота карусели и чашечных узлов
+                    </div>
+                </div>
+                <div class="price-tag" style="background:#ffebee;">💡 Рекомендуемая зернистость: Р180 (ворсистый МДФ), Р220/240 (стандарт), Р400 + мягкие щётки для белого грунта.</div>
+            </div>
+            <div style="flex: 0.8;">
+                <div class="photo-placeholder" style="height: 100%; display: flex; flex-direction: column; justify-content: center;">📸 Место для фото: пример обработанной детали (фасад с фрезеровкой)</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- СЛАЙД 4 - КОМПЛЕКТАЦИЯ И ЦЕНЫ -->
+    <div class="slide">
+        <div class="slide-title">Комплектация «Премиум» — цены</div>
+        <div class="grid-2col">
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: базовый станок РШМ 8</div>
+                <strong>🔹 Базовый станок РШМ 8</strong><br>
+                8-осевая карусель, 20 барабанов, вакуумный стол, базовые регулировки.
+                <div class="price-tag" style="margin-top: 12px;">2 100 000 ₽</div>
+            </div>
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: PLC модуль (пульт)</div>
+                <strong>🎛 PLC модуль (пульт управления)</strong><br>
+                Точные настройки глубины, скорости, 100 программ, режим погонаж.
+                <div class="price-tag" style="margin-top: 12px;">270 000 ₽</div>
+            </div>
+        </div>
+        <div class="grid-2col">
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: чашечный узел №1 (абразив)</div>
+                <strong>🧽 1‑й чашечный узел (зерно 180/220/240)</strong><br>
+                Для МДФ, вертикальной стенки, изолятора.
+                <div class="price-tag" style="margin-top: 12px;">550 000 ₽</div>
+            </div>
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: чашечный узел №2 (нейлон)</div>
+                <strong>🌿 2‑й чашечный узел (нейлон Р240)</strong><br>
+                Деликатная шлифовка изолятора и мягких грунтов.
+                <div class="price-tag" style="margin-top: 12px;">550 000 ₽</div>
+            </div>
+        </div>
+        <div>
+            <div class="photo-placeholder">📸 Место для фото: комплект расходников (барабаны + чашки)</div>
+            <strong>📦 Дополнительный комплект расходников:</strong> барабаны Р400 (20 шт) + чашки Р400 (32 шт)
+            <div class="price-tag" style="margin-top: 8px;">230 000 ₽</div>
+        </div>
+        <div class="total-price">ИТОГО (Премиум): 3 700 000 ₽</div>
+        <div class="small-note" style="margin-top: 12px;">*Включает базовый станок, PLC, 2 чашки, доп. расходку. Возможна иная комплектация.</div>
+    </div>
+
+    <!-- СЛАЙД 5 - ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ -->
+    <div class="slide">
+        <div class="slide-title">Технические характеристики РШМ 8</div>
+        <table class="tech-table">
+            <tr><th>Габариты (Д×Ш×В) с 2 узлами, стол 3 м</th><td>8200 × 1800 × 2300 мм</td>
+            <tr><th>Масса станка</th><td>1100–1300 кг</td>
+            <tr><th>Установленная мощность</th><td>12 кВт</td>
+            <tr><th>Длина / диаметр барабанов</th><td>200 мм / 230 мм</td>
+            <tr><th>Количество барабанов / чашек*</th><td>20 шт / 32 шт</td>
+            <tr><th>Ось шлифовального узла</th><td>8</td>
+            <tr><th>Вакуумная станция (м³/ч / кВт)</th><td>320 / 5,5</td>
+            <tr><th>Аспирация (патрубки)</th><td>4 × Ø160 мм</td>
+            <tr><th>Скорость стола макс., м/мин</th><td>5,3</td>
+            <tr><th>Размеры деталей (Ш×В×Д), мм</th><td>1200 × 100 × 3000</td>
+            <tr><th>Регулировки (все параметры)</th><td>есть (PLC точные)</td>
+        </table>
+        <div class="small-note">*Количество чашек зависит от комплектации, в Премиум-наборе указано 32 шт.</div>
+        <div class="photo-placeholder" style="margin-top: 16px;">📸 Место для фото: станок в цехе / процесс шлифовки</div>
+    </div>
+
+    <!-- СЛАЙД 6 - ПРОИЗВОДИТЕЛЬНОСТЬ -->
+    <div class="slide">
+        <div class="slide-title">Производительность станка в день</div>
+        <div class="grid-2col">
+            <div>
+                <ul style="margin-left: 20px; line-height: 1.6;">
+                    <li>120 м² МДФ – первичная шлифовка</li>
+                    <li>120 м² МДФ (изолятор + белый грунт)</li>
+                    <li>80 дверей готовых под покраску</li>
+                    <li>120 дверей готовых под плёнку</li>
+                </ul>
+            </div>
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: пример готовой двери / фасада</div>
+                <strong>🔄 3 типа обработки:</strong><br>
+                • Первичная (Р150–Р240)<br>
+                • По изолятору (абразив 220/240)<br>
+                • По мягкому белому грунту (Р400 + щётки)
+            </div>
+        </div>
+        <div class="price-tag" style="margin-top: 10px;">⚙️ Настройки PLC позволяют менять режим за секунды, достигая эталонного качества без проб.</div>
+    </div>
+
+    <!-- СЛАЙД 7 - ВОПРОСЫ-ОТВЕТЫ И УСЛОВИЯ -->
+    <div class="slide">
+        <div class="slide-title">Часто задают о РШМ 8</div>
+        <div class="qa-block">
+            <p><strong>❓ Можно ли шлифовать 3D-профили и криволинейные детали?</strong><br>✅ Да, 8-ми осевая карусель + чашечные узлы идеально отрабатывают сложный рельеф, вертикальные стенки.</p>
+            <p><strong>❓ Подходит для МДФ с высоким ворсом?</strong><br>✅ Рекомендуем зерно Р180 на первичной шлифовке. PLC позволяет точно регулировать высоту и прижим.</p>
+            <p><strong>❓ Какая гарантия и сервис?</strong><br>🛡 Гарантия 12 месяцев. Дистанционная поддержка, выезд инженера, поставка расходных материалов.</p>
+            <p><strong>❓ Есть ли демонстрация работы?</strong><br>✅ Да, на производственном участке компании. Возможна обработка ваших деталей до получения эталонного качества.</p>
+        </div>
+        <div class="slide-title" style="font-size: 24px; margin-top: 20px;">Условия поставки и оплаты</div>
+        <ul style="margin-left: 28px;">
+            <li>Срок изготовления — 35 рабочих дней</li>
+            <li>Оплата: 70% предоплата, 30% по факту готовности к отгрузке</li>
+            <li>Доставка и шеф-монтаж — по согласованию</li>
+            <li>Предоставляем полную консультацию по технологии после вашего ТЗ (фото фрезеровки, материалы покраски, объёмы).</li>
+        </ul>
+    </div>
+
+    <!-- СЛАЙД 8 - ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ И КОНТАКТЫ -->
+    <div class="slide">
+        <div class="slide-title">Дополнительные услуги и сервис</div>
+        <div class="grid-2col">
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: аспирационная установка</div>
+                <strong>🌪 Аспирационные системы</strong><br>
+                Подберем и смонтируем установки 5–12 м³/ч, воздуховоды под ключ. Эффективное удаление пыли из зоны шлифовки.
+            </div>
+            <div>
+                <div class="photo-placeholder">📸 Место для фото: кромкошлифовальный станок (АИСТ/ТОМ)</div>
+                <strong>🔧 Кромкошлифовальные станки</strong><br>
+                ТОМ-1У, АИСТ, окрасочные камеры — полное оснащение цеха отделки.
+            </div>
+        </div>
+        <div class="contact-row">
+            <div>📞 АНКОРД · Производственное оборудование</div>
+            <div>📱 +7 (927) 375-81-23</div>
+            <div>🌐 ankord58.ru</div>
+        </div>
+        <div style="text-align: center; margin-top: 24px; font-size: 14px; color: #2c3e66;">
+            *Полное коммерческое предложение с видео и демонстрацией — по запросу. Работаем по всей РФ.
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
